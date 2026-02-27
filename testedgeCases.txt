@@ -1,0 +1,27 @@
+Test Cases: 
+
+- (i) Homepage 
+	- Request URL: http://localhost:3000/
+	- Expected Behavior: Server reads home.html and serves it.
+
+- (ii) Dog Facts (integer) 
+	- Request URL: http://localhost:3000/facts?number=3
+	- Expected Behavior: Server sends three dog facts.
+
+- (iii) Dog Facts
+	- Request URL: http://localhost:3000/facts
+	- Expected Behavior: Server sends all dog facts. 
+
+Edge Cases: 
+
+- (i) Invalid Route 
+	- Request URL: http://localhost:3000/random123
+	- Expected Behavior: Cannot process get request 
+
+- (ii) Dog Facts (invalid integer) 
+	- Request URL: http://localhost:3000/facts?number=-2
+	- Expected Behavior: Client Error State
+
+- (iii) Dog Facts (Decimal)
+	- Request URL: http://localhost:3000/facts?number=3.5
+	- Expected Behavior: Server sends three dog facts, only accounting for the integer and not rounding to four facts. 
