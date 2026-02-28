@@ -25,8 +25,6 @@ app.get('/facts', (req, res) => {
         const requestedFacts = dogFacts.slice(0, limit);
         return res.json(requestedFacts);
         }
-        const requestedFacts = dogFacts.slice(0, limit);
-        return res.json(requestedFacts);
     // 3. If no number is provided, return all facts
     res.json(dogFacts);
 });
